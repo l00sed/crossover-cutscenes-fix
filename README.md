@@ -18,7 +18,7 @@ Unlike approaches that replace Wine's Media Foundation DLLs with native Windows 
 
 ## Requirements
 
-- **macOS** 13.0 or later (Apple Silicon or Intel)
+- **macOS** 13.0 or later (Apple Silicon)
 - **CrossOver** 24.0.4 or later (tested up to 26.1.0)
 - **Xcode Command Line Tools** — install with `xcode-select --install`
 - **Rosetta 2** (Apple Silicon only) — install with `softwareupdate --install-rosetta`
