@@ -1,5 +1,15 @@
 # cx-gst-libav-fix
 
+> **This repo has been superseded by [re-engine-macos](https://github.com/l00sed/re-engine-macos)**, a unified monorepo that supports all RE Engine games (RE3, RE8, RE7, RE2, RE4) with a single shared codebase.
+>
+> **If you're installing for the first time**, use the new repo instead.
+>
+> **If you're upgrading from this repo**, uninstall first (`./uninstall.sh`), then follow the new repo's instructions. The file naming convention has changed (`movie_*.bin` -> `re8_movie_*.bin`).
+>
+> This repo is preserved for reference but will no longer be updated.
+
+---
+
 Fix video cutscene playback in CrossOver games on macOS by building the missing GStreamer codec plugin.
 
 ## The Problem
